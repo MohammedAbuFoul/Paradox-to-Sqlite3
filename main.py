@@ -51,7 +51,7 @@ paradox_files = glob(f'{paradox_folder}\\*.DB')
 
 # call the function for each table
 for paradox_file in paradox_files:
-    paradox_table()
+    paradox_table(paradox_file)
 # closing sqlite connection
 con.close()
 
