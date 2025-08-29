@@ -3,12 +3,14 @@
 convert old paradox database files to a sqlite database
 this simple python script convert paradox database files to sqlite3 thanks to pypxlib just:
 
-1. install it using pip 
+1. clone repostory or just copy/download main.py
 
+2. install requirments pypxlib using pip
+```
 pip install pypxlib
+```
+3. change pardox folder location
 
-2. change pardox folder location
+4. change output database (optional)
 
-3. change output database (optional)
-
-4. run main.py
+5. run main.py
